@@ -1,0 +1,334 @@
+[
+  {
+    "id": "n1",
+    "ownerId": "u3",
+    "type": "pdf",
+    "title": "Arquitetura de Microsserviços e Comunicação Assíncrona",
+    "course": "Engenharia de Software II",
+    "major": "Sistemas de Informação",
+    "campus": "Universidade de São Paulo",
+    "country": "Brasil",
+    "lang": "pt",
+    "content": "A arquitetura de microsserviços divide uma aplicação monolítica em pequenos serviços independentes, onde cada serviço executa seu próprio processo e se comunica por meio de mecanismos leves, geralmente APIs REST ou mensageria assíncrona. O principal benefício dessa abordagem é a escalabilidade independente: se o módulo de notificações recebe um pico de acessos, apenas esse serviço precisa ser replicado, economizando recursos computacionais. No entanto, a distribuição traz desafios significativos de consistência de dados. Em vez de transações ACID tradicionais em um único banco de dados, utilizamos o padrão Saga para gerenciar transações distribuídas por meio de eventos locais e ações compensatórias em caso de falha. Além disso, a comunicação assíncrona com message brokers como RabbitMQ ou Apache Kafka reduz o acoplamento temporal entre serviços, garantindo que uma falha temporária no consumidor não derrube o produtor da mensagem. Para manter a observabilidade em ambientes distribuídos, é indispensável implementar rastreamento distribuído (distributed tracing) e logs centralizados com identificadores de correlação.",
+    "coverAsset": "",
+    "fileAsset": "assets/docs/n1.pdf",
+    "fallbackTranslations": {
+      "id": "Arsitektur microservices memecah aplikasi monolitik menjadi layanan-layanan kecil yang independen, di mana setiap layanan menjalankan prosesnya sendiri dan berkomunikasi melalui mekanisme ringan seperti REST API atau antrean pesan asinkron. Manfaat utama pendekatan ini adalah skalabilitas independen: jika modul notifikasi mengalami lonjakan trafik, hanya layanan tersebut yang perlu direplikasi sehingga menghemat sumber daya komputasi. Namun, sistem terdistribusi membawa tantangan besar dalam konsistensi data. Alih-alih transaksi ACID tradisional pada satu basis data, pola Saga digunakan untuk mengelola transaksi terdistribusi melalui event lokal dan tindakan kompensasi jika terjadi kegagalan. Selain itu, komunikasi asinkron menggunakan message broker seperti RabbitMQ atau Apache Kafka mengurangi ketergantungan waktu antarlayanan, memastikan kegagalan sementara pada konsumen tidak menghentikan pengirim pesan. Untuk menjaga observabilitas di lingkungan terdistribusi, penerapan distributed tracing dan log terpusat dengan ID korelasi sangat diperlukan.",
+      "en": "Microservices architecture decomposes a monolithic application into small, independent services, where each service runs its own process and communicates via lightweight mechanisms, typically REST APIs or asynchronous messaging. The primary benefit of this approach is independent scalability: if the notification module experiences a traffic spike, only that service needs to be replicated, saving computing resources. However, distribution introduces significant data consistency challenges. Instead of traditional ACID transactions in a single database, the Saga pattern is used to manage distributed transactions through local events and compensating actions upon failure. Furthermore, asynchronous communication with message brokers like RabbitMQ or Apache Kafka reduces temporal coupling between services, ensuring that a temporary consumer outage does not crash the message producer. To maintain observability in distributed environments, implementing distributed tracing and centralized logging with correlation IDs is essential."
+    },
+    "comments": [
+      {
+        "id": "n1c1",
+        "authorId": "u1",
+        "text": "Materinya jelas banget, bagian pola Saga-nya membantu buat tugas kelompokku.",
+        "lang": "id",
+        "score": 12,
+        "minutesAgo": 12,
+        "replies": [
+          {
+            "id": "n1c1r1",
+            "authorId": "u3",
+            "text": "Fico feliz que ajudou! Se quiser, posso mandar um exemplo de implementação.",
+            "lang": "pt",
+            "score": 3,
+            "minutesAgo": 8,
+            "fallbackTranslations": {
+              "id": "Senang bisa membantu! Kalau mau, aku bisa kirim contoh implementasinya.",
+              "en": "Glad it helped! If you like, I can send an implementation example."
+            }
+          },
+          {
+            "id": "n1c1r2",
+            "authorId": "u1",
+            "text": "Boleh banget, ditunggu ya!",
+            "lang": "id",
+            "score": 1,
+            "minutesAgo": 5
+          },
+          {
+            "id": "n1c1r3",
+            "authorId": "u9",
+            "text": "Does the note also cover Kafka partition strategies?",
+            "lang": "en",
+            "score": 2,
+            "minutesAgo": 3,
+            "fallbackTranslations": {
+              "id": "Apakah catatan ini juga membahas strategi partisi Kafka?"
+            }
+          }
+        ]
+      },
+      {
+        "id": "n1c2",
+        "authorId": "u5",
+        "text": "Great summary of distributed tracing. Is there a follow-up on observability tools?",
+        "lang": "en",
+        "score": 4,
+        "minutesAgo": 95,
+        "fallbackTranslations": {
+          "id": "Ringkasan distributed tracing yang bagus. Apakah ada lanjutan soal tools observabilitas?"
+        },
+        "replies": [
+          {
+            "id": "n1c2r1",
+            "authorId": "u3",
+            "text": "Sim, vou publicar uma parte 2 sobre Jaeger e OpenTelemetry em breve.",
+            "lang": "pt",
+            "score": 2,
+            "minutesAgo": 60,
+            "fallbackTranslations": {
+              "id": "Ya, aku akan segera menerbitkan bagian 2 tentang Jaeger dan OpenTelemetry.",
+              "en": "Yes, I'll publish a part 2 on Jaeger and OpenTelemetry soon."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2",
+    "ownerId": "u9",
+    "type": "pdf",
+    "title": "Fundamentals of Attention Mechanisms in Transformers",
+    "course": "Natural Language Processing",
+    "major": "Data Science",
+    "campus": "IIT Bombay",
+    "country": "India",
+    "lang": "en",
+    "content": "Before the introduction of the Transformer architecture, sequence modeling relied heavily on Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) networks. These architectures processed tokens sequentially, creating a computational bottleneck that prevented parallelization and caused vanishing gradients over long sequences. The self-attention mechanism solves this limitation by allowing every token in an input sequence to directly attend to every other token regardless of their positional distance. Mathematically, each input embedding is projected into three vectors: Query (Q), Key (K), and Value (V). The attention score is computed by taking the dot product of the Query with all Keys, scaling by the square root of the key dimension to stabilize gradients, and applying a softmax function to obtain attention weights. These weights determine how much focus each word receives when constructing the contextual representation. Multi-head attention extends this concept by running several attention mechanisms in parallel, enabling the model to capture syntactic dependencies, semantic roles, and coreference relationships simultaneously across different representation subspaces.",
+    "coverAsset": "",
+    "fileAsset": "assets/docs/n2.pdf",
+    "fallbackTranslations": {
+      "id": "Sebelum diperkenalkannya arsitektur Transformer, pemodelan sekuens sangat bergantung pada Recurrent Neural Networks (RNN) dan Long Short-Term Memory (LSTM). Arsitektur ini memproses token secara berurutan, menciptakan hambatan komputasi yang mencegah paralelisasi dan menyebabkan vanishing gradient pada sekuens panjang. Mekanisme self-attention mengatasi keterbatasan ini dengan memungkinkan setiap token dalam sekuens input memperhatikan langsung setiap token lainnya tanpa memandang jarak posisinya. Secara matematis, setiap embedding input diproyeksikan menjadi tiga vektor: Query (Q), Key (K), dan Value (V). Skor attention dihitung melalui perkalian titik (dot product) antara Query dan seluruh Key, diskalakan dengan akar kuadrat dimensi key untuk menstabilkan gradien, lalu diterapkan fungsi softmax untuk memperoleh bobot attention. Bobot ini menentukan seberapa besar fokus tiap kata saat membangun representasi kontekstual. Multi-head attention memperluas konsep ini dengan menjalankan beberapa mekanisme attention secara paralel sehingga model mampu menangkap dependensi sintaksis, peran semantik, dan hubungan referensi secara bersamaan.",
+      "en": "Before the introduction of the Transformer architecture, sequence modeling relied heavily on Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) networks. These architectures processed tokens sequentially, creating a computational bottleneck that prevented parallelization and caused vanishing gradients over long sequences. The self-attention mechanism solves this limitation by allowing every token in an input sequence to directly attend to every other token regardless of their positional distance. Mathematically, each input embedding is projected into three vectors: Query (Q), Key (K), and Value (V). The attention score is computed by taking the dot product of the Query with all Keys, scaling by the square root of the key dimension to stabilize gradients, and applying a softmax function to obtain attention weights. These weights determine how much focus each word receives when constructing the contextual representation. Multi-head attention extends this concept by running several attention mechanisms in parallel, enabling the model to capture syntactic dependencies, semantic roles, and coreference relationships simultaneously across different representation subspaces."
+    },
+    "comments": [
+      {
+        "id": "n2c1",
+        "authorId": "u7",
+        "text": "The Q/K/V explanation finally made multi-head attention click for me.",
+        "lang": "en",
+        "score": 9,
+        "minutesAgo": 180,
+        "fallbackTranslations": {
+          "id": "Penjelasan Q/K/V akhirnya membuat multi-head attention masuk akal buatku."
+        },
+        "replies": [
+          {
+            "id": "n2c1r1",
+            "authorId": "u9",
+            "text": "Glad it helped! I can share the scaled dot-product derivation too.",
+            "lang": "en",
+            "score": 2,
+            "minutesAgo": 150,
+            "fallbackTranslations": {
+              "id": "Senang membantu! Aku juga bisa membagikan penurunan rumus scaled dot-product."
+            }
+          },
+          {
+            "id": "n2c1r2",
+            "authorId": "u1",
+            "text": "Mau dong kak, ditunggu derivasinya!",
+            "lang": "id",
+            "score": 1,
+            "minutesAgo": 140
+          }
+        ]
+      },
+      {
+        "id": "n2c2",
+        "authorId": "u4",
+        "text": "Gibt es auch Material zu Positional Encoding?",
+        "lang": "de",
+        "score": 3,
+        "minutesAgo": 400,
+        "fallbackTranslations": {
+          "id": "Apakah ada materi tentang Positional Encoding juga?",
+          "en": "Is there also material on positional encoding?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n3",
+    "ownerId": "u2",
+    "type": "ppt",
+    "title": "人間中心設計とユーザビリティ評価の基本",
+    "course": "ヒューマンコンピュータインタラクション",
+    "major": "Computer Science",
+    "campus": "University of Tokyo",
+    "country": "Jepang",
+    "lang": "ja",
+    "content": "Slide 1: 人間中心設計（Human-Centered Design）とは、システム開発の初期段階から実際のユーザーのニーズ、行動特性、および利用環境を深く理解し、それを設計に反映させるプロセスです。\nSlide 2: 優れたインターフェースを構築するためには、開発者の直感だけに頼るのではなく、反復的なプロトタイピングと客観的なユーザビリティ評価が不可欠となります。\nSlide 3: ヒューリスティック評価では、専門家がヤコブ・ニールセンの10原則などの設計基準に基づき、インターフェースの使いにくさや一貫性の欠如を早期に発見します。\nSlide 4: 実際のユーザーに特定のタスクを実行してもらい、その操作過程や発話思考法（Think-Aloud Protocol）を観察するユーザビリティテストは、現場特有の課題を明らかにする上で非常に有効です。\nSlide 5: 定性的データとタスク完了時間やエラー率といった定量的指標を組み合わせることで、直感的で学習コストの低いデジタル体験を実現できます。",
+    "coverAsset": "",
+    "fileAsset": "",
+    "fallbackTranslations": {
+      "id": "Slide 1: Human-Centered Design adalah proses memahami kebutuhan, karakteristik perilaku, dan lingkungan pengguna secara mendalam sejak tahap awal pengembangan sistem.\nSlide 2: Untuk membangun antarmuka yang unggul, diperlukan pembuatan prototipe berulang dan evaluasi usability yang objektif.\nSlide 3: Dalam evaluasi heuristik, para ahli memeriksa antarmuka berdasarkan 10 prinsip Jakob Nielsen untuk menemukan masalah inkonsistensi sejak dini.\nSlide 4: Uji usability menggunakan metode Think-Aloud Protocol dengan mengamati pengguna nyata menyelesaikan tugas sangat efektif mengungkap kendala lapangan.\nSlide 5: Menggabungkan data kualitatif dan metrik kuantitatif seperti waktu penyelesaian tugas serta tingkat kesalahan akan menghasilkan pengalaman digital yang intuitif.",
+      "en": "Slide 1: Human-Centered Design is a process of deeply understanding real users' needs, behavioral characteristics, and usage environments from the early stages of system development.\nSlide 2: To build a superior interface, iterative prototyping and objective usability evaluation are essential rather than relying solely on developer intuition.\nSlide 3: In heuristic evaluation, experts inspect the interface based on Jakob Nielsen's 10 principles to detect usability flaws and inconsistencies early.\nSlide 4: Usability testing using the Think-Aloud Protocol while observing real users perform tasks is highly effective for uncovering real-world friction points.\nSlide 5: Combining qualitative insights with quantitative metrics such as task completion time and error rates leads to intuitive digital experiences."
+    },
+    "comments": [
+      {
+        "id": "n3c1",
+        "authorId": "u1",
+        "text": "Ada contoh formulir untuk Think-Aloud Protocol nggak?",
+        "lang": "id",
+        "score": 5,
+        "minutesAgo": 1500,
+        "replies": [
+          {
+            "id": "n3c1r1",
+            "authorId": "u2",
+            "text": "あとで評価シートのテンプレートを共有します。",
+            "lang": "ja",
+            "score": 3,
+            "minutesAgo": 1400,
+            "fallbackTranslations": {
+              "id": "Nanti aku bagikan template lembar evaluasinya.",
+              "en": "I'll share an evaluation sheet template later."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4",
+    "ownerId": "u4",
+    "type": "pdf",
+    "title": "CAP-Theorem und Eventual Consistency in Verteilten Datenbanken",
+    "course": "Verteilte Systeme",
+    "major": "Informatik",
+    "campus": "TU Munich",
+    "country": "Jerman",
+    "lang": "de",
+    "content": "Das CAP-Theorem besagt, dass ein verteiltes Datensystem im Falle einer Netzwerkpartitionierung (Partition Tolerance) nicht gleichzeitig strikte Konsistenz (Consistency) und volle Verfügbarkeit (Availability) garantieren kann. Da Netzwerkausfälle in global verteilten Systemen unvermeidbar sind, müssen Systemarchitekten zwischen CP-Systemen und AP-Systemen abwägen. Ein CP-System verweigert Schreib- oder Leseoperationen, wenn nicht sichergestellt werden kann, dass alle Knoten den aktuellsten Datenstand besitzen, was beispielsweise bei Banktransaktionen entscheidend ist. Ein AP-System hingegen beantwortet jede Anfrage weiterhin, selbst wenn einige Replikate veraltete Daten liefern. Um dennoch langfristige Datenintegrität zu erreichen, setzen moderne NoSQL-Datenbanken auf Eventual Consistency. Dabei werden Änderungen asynchron zwischen den Knoten repliziert, sodass alle Replikate nach einer gewissen Zeit ohne neue Schreibzugriffe denselben Zustand erreichen. Konflikte bei gleichzeitigen Schreibvorgängen werden häufig durch Vektoruhren oder Last-Write-Wins-Strategien aufgelöst.",
+    "coverAsset": "",
+    "fileAsset": "assets/docs/n4.pdf",
+    "fallbackTranslations": {
+      "id": "Teorema CAP menyatakan bahwa sistem data terdistribusi tidak dapat menjamin konsistensi ketat (Consistency) dan ketersediaan penuh (Availability) secara bersamaan ketika terjadi partisi jaringan (Partition Tolerance). Karena gangguan jaringan tidak dapat dihindari dalam sistem terdistribusi global, arsitek sistem harus memilih antara sistem CP dan sistem AP. Sistem CP menolak operasi baca atau tulis jika tidak dapat memastikan semua node memiliki data terbaru, yang sangat penting misalnya pada transaksi perbankan. Sebaliknya, sistem AP tetap menjawab setiap permintaan meskipun sebagian replika memberikan data lama. Untuk tetap mencapai integritas data jangka panjang, basis data NoSQL modern mengandalkan Eventual Consistency, di mana perubahan direplikasi secara asinkron antar-node sehingga semua replika mencapai kondisi yang sama setelah beberapa waktu tanpa penulisan baru. Konflik akibat penulisan bersamaan umumnya diselesaikan menggunakan vector clocks atau strategi Last-Write-Wins.",
+      "en": "The CAP theorem states that a distributed data system cannot simultaneously guarantee strict Consistency and full Availability in the event of a network partition (Partition Tolerance). Because network failures are unavoidable in globally distributed systems, system architects must trade off between CP systems and AP systems. A CP system rejects read or write operations if it cannot ensure that all nodes hold the latest data state, which is critical for scenarios like banking transactions. Conversely, an AP system continues to respond to every request even if some replicas return stale data. To still achieve long-term data integrity, modern NoSQL databases rely on Eventual Consistency, where updates are replicated asynchronously across nodes so all replicas converge to the same state after a period without new writes. Conflicts from concurrent writes are commonly resolved using vector clocks or Last-Write-Wins strategies."
+    },
+    "comments": [
+      {
+        "id": "n4c1",
+        "authorId": "u10",
+        "text": "The banking example for CP vs AP is spot on. Very easy to remember.",
+        "lang": "en",
+        "score": 7,
+        "minutesAgo": 2900,
+        "fallbackTranslations": {
+          "id": "Contoh perbankan untuk CP vs AP sangat tepat dan mudah diingat."
+        },
+        "replies": [
+          {
+            "id": "n4c1r1",
+            "authorId": "u4",
+            "text": "Danke! Als Nächstes schreibe ich über Quorum-Reads und -Writes.",
+            "lang": "de",
+            "score": 2,
+            "minutesAgo": 2800,
+            "fallbackTranslations": {
+              "id": "Terima kasih! Selanjutnya aku akan menulis soal quorum read dan write.",
+              "en": "Thanks! Next I'll write about quorum reads and writes."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5",
+    "ownerId": "u6",
+    "type": "text",
+    "title": "Effets de réseau et marchés bifaces dans l'économie numérique",
+    "course": "Économie Numérique",
+    "major": "Sciences Économiques",
+    "campus": "Sorbonne Université",
+    "country": "Prancis",
+    "lang": "fr",
+    "content": "Les plateformes numériques modernes reposent souvent sur des marchés bifaces (two-sided markets) qui mettent en relation deux groupes d'utilisateurs distincts, tels que des créateurs de contenu et des lecteurs, ou des étudiants cherchant de l'aide et des tuteurs. La valeur d'une telle plateforme dépend fortement des effets de réseau croisés : plus il y a d'étudiants partageant des notes de cours de qualité, plus la plateforme devient attractive pour de nouveaux apprenants, ce qui incite en retour davantage de contributeurs à publier. Cependant, ces plateformes font face au problème de l'œuf et de la poule lors de leur lancement. Pour atteindre la masse critique, elles adoptent souvent des stratégies de subventionnement asymétrique, rendant l'accès gratuit pour le côté le plus sensible au prix tout en monétisant des services à valeur ajoutée.",
+    "coverAsset": "",
+    "fileAsset": "",
+    "fallbackTranslations": {
+      "id": "Platform digital modern sering kali bertumpu pada pasar dua sisi (two-sided markets) yang menghubungkan dua kelompok pengguna berbeda, seperti pembuat konten dan pembaca, atau mahasiswa pencari bantuan dan tutor. Nilai platform semacam ini sangat bergantung pada efek jaringan silang: semakin banyak mahasiswa yang membagikan catatan kuliah berkualitas, semakin menarik platform tersebut bagi pembelajar baru, yang pada gilirannya mendorong lebih banyak kontributor untuk memublikasikan materi. Namun, platform ini menghadapi masalah ayam dan telur saat peluncuran. Untuk mencapai massa kritis, mereka sering menerapkan strategi subsidi asimetris dengan menggratiskan akses bagi sisi yang paling sensitif terhadap harga sambil memonetisasi layanan bernilai tambah.",
+      "en": "Modern digital platforms often rely on two-sided markets that connect two distinct user groups, such as content creators and readers, or students seeking help and tutors. The value of such a platform heavily depends on cross-side network effects: the more students share quality lecture notes, the more attractive the platform becomes to new learners, which in turn encourages more contributors to publish. However, these platforms face the chicken-and-egg problem at launch. To reach critical mass, they often adopt asymmetric subsidization strategies, making access free for the more price-sensitive side while monetizing value-added services."
+    },
+    "comments": [
+      {
+        "id": "n5c1",
+        "authorId": "u1",
+        "text": "Masalah ayam-telur di platform dua sisi relate banget sama proyek aplikasi kami.",
+        "lang": "id",
+        "score": 6,
+        "minutesAgo": 720,
+        "replies": [
+          {
+            "id": "n5c1r1",
+            "authorId": "u6",
+            "text": "Merci ! La subvention asymétrique est souvent la clé au lancement.",
+            "lang": "fr",
+            "score": 1,
+            "minutesAgo": 700,
+            "fallbackTranslations": {
+              "id": "Terima kasih! Subsidi asimetris sering menjadi kunci saat peluncuran.",
+              "en": "Thanks! Asymmetric subsidization is often the key at launch."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n6",
+    "ownerId": "u8",
+    "type": "text",
+    "title": "Protocolos MQTT y CoAP para Redes de Sensores IoT",
+    "course": "Sistemas Embebidos e IoT",
+    "major": "Ingeniería en Robótica",
+    "campus": "Tecnológico de Monterrey",
+    "country": "Meksiko",
+    "lang": "es",
+    "content": "En el diseño de redes de sensores inalámbricos para ciudades inteligentes, la elección del protocolo de comunicación es crítica debido a las limitaciones de batería y ancho de banda de los microcontroladores. MQTT (Message Queuing Telemetry Transport) utiliza una arquitectura de publicación y suscripción sobre TCP, ideal para telemetría continua donde un bróker central distribuye los mensajes mediante temas jerárquicos y ofrece tres niveles de calidad de servicio (QoS). Por otro lado, CoAP (Constrained Application Protocol) funciona sobre UDP siguiendo un modelo RESTful similar a HTTP, pero con encabezados binarios compactos de apenas 4 bytes. Mientras que MQTT destaca en conexiones persistentes y redes con latencia variable, CoAP resulta más eficiente en dispositivos con memoria extremadamente reducida que requieren comunicación directa punto a punto y bajo consumo energético.",
+    "coverAsset": "",
+    "fileAsset": "",
+    "fallbackTranslations": {
+      "id": "Dalam perancangan jaringan sensor nirkabel untuk kota pintar, pemilihan protokol komunikasi sangat krusial karena keterbatasan baterai dan lebar pita mikrokontroler. MQTT (Message Queuing Telemetry Transport) menggunakan arsitektur publish-subscribe di atas TCP, ideal untuk telemetri berkelanjutan di mana broker pusat mendistribusikan pesan melalui topik hierarkis serta menawarkan tiga tingkat Quality of Service (QoS). Di sisi lain, CoAP (Constrained Application Protocol) berjalan di atas UDP mengikuti model RESTful mirip HTTP, namun dengan header biner ringkas berukuran hanya 4 byte. Sementara MQTT unggul pada koneksi persisten dan jaringan dengan latensi bervariasi, CoAP lebih efisien pada perangkat dengan memori sangat terbatas yang membutuhkan komunikasi langsung titik-ke-titik serta konsumsi daya rendah.",
+      "en": "In designing wireless sensor networks for smart cities, choosing the right communication protocol is critical due to microcontroller battery and bandwidth constraints. MQTT (Message Queuing Telemetry Transport) uses a publish-subscribe architecture over TCP, ideal for continuous telemetry where a central broker distributes messages via hierarchical topics and offers three Quality of Service (QoS) levels. On the other hand, CoAP (Constrained Application Protocol) runs over UDP following a RESTful model similar to HTTP, but with compact binary headers of just 4 bytes. While MQTT excels in persistent connections and networks with variable latency, CoAP is more efficient on ultra-constrained memory devices requiring direct point-to-point communication and low power consumption."
+    },
+    "comments": [
+      {
+        "id": "n6c1",
+        "authorId": "u2",
+        "text": "Which one would you pick for a battery-powered camera node, MQTT or CoAP?",
+        "lang": "en",
+        "score": 4,
+        "minutesAgo": 330,
+        "fallbackTranslations": {
+          "id": "Mana yang kamu pilih untuk node kamera bertenaga baterai, MQTT atau CoAP?"
+        },
+        "replies": [
+          {
+            "id": "n6c1r1",
+            "authorId": "u8",
+            "text": "Depende del tráfico: para video, ninguno; para eventos livianos, CoAP.",
+            "lang": "es",
+            "score": 3,
+            "minutesAgo": 300,
+            "fallbackTranslations": {
+              "id": "Tergantung trafiknya: untuk video, keduanya tidak cocok; untuk event ringan, CoAP.",
+              "en": "Depends on the traffic: for video, neither; for lightweight events, CoAP."
+            }
+          },
+          {
+            "id": "n6c1r2",
+            "authorId": "u1",
+            "text": "Noted, makasih infonya kak!",
+            "lang": "id",
+            "score": 0,
+            "minutesAgo": 280
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,284 @@
+[
+  {
+    "id": "r1",
+    "name": "Global AI Hackathon Prep",
+    "topic": "Brainstorming ide aplikasi, pembagian tech stack, dan sprint lintas zona waktu",
+    "description": "Grup koordinasi tim lintas negara untuk membangun prototipe aplikasi edukasi berbasis Gemini API.",
+    "isGlobal": true,
+    "isPrivate": false,
+    "ownerId": "u2",
+    "memberIds": ["u1", "u2", "u3", "u4", "u5", "u9"],
+    "memberCount": 64,
+    "inviteCode": "",
+    "messages": [
+      {
+        "id": "rm1",
+        "senderId": "u2",
+        "text": "皆さん、こんにちは！ハッカソンのテーマ「国境を越える学生コミュニティ」についてアイデアを出しましょう。",
+        "lang": "ja",
+        "fallbackTranslations": {
+          "id": "Halo semuanya! Mari kita sumbang saran ide untuk tema hackathon 'Komunitas Mahasiswa Lintas Batas'.",
+          "en": "Hello everyone! Let's brainstorm ideas for the hackathon theme 'Cross-Border Student Communities'."
+        }
+      },
+      {
+        "id": "rm2",
+        "senderId": "u3",
+        "text": "Que tal um app onde estudantes possam trocar resumos de aulas e conversar sem barreira de idioma?",
+        "lang": "pt",
+        "fallbackTranslations": {
+          "id": "Bagaimana kalau aplikasi tempat mahasiswa bisa bertukar ringkasan kuliah dan mengobrol tanpa hambatan bahasa?",
+          "en": "How about an app where students can exchange lecture notes and chat without language barriers?"
+        }
+      },
+      {
+        "id": "rm3",
+        "senderId": "u1",
+        "text": "Setuju sama Camila! Kita bisa pakai Gemini API untuk terjemahan kontekstual sekaligus fitur ringkasan catatan kuliah.",
+        "lang": "id",
+        "fallbackTranslations": {
+          "id": "Setuju sama Camila! Kita bisa pakai Gemini API untuk terjemahan kontekstual sekaligus fitur ringkasan catatan kuliah.",
+          "en": "I agree with Camila! We can use the Gemini API for contextual translation as well as a lecture note summarization feature."
+        }
+      },
+      {
+        "id": "rm4",
+        "senderId": "u9",
+        "text": "We should also include an AI buddy matcher based on academic interests and complementary skills for project teams.",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Kita juga sebaiknya menyertakan pencocokan teman AI berdasarkan minat akademik dan keahlian yang saling melengkapi untuk tim proyek.",
+          "en": "We should also include an AI buddy matcher based on academic interests and complementary skills for project teams."
+        }
+      },
+      {
+        "id": "rm5",
+        "senderId": "u4",
+        "text": "Gute Idee! Für den Prototyp sollten wir auf ein Backend verzichten und lokale JSON-Daten mit Caching nutzen, damit die Demo stabil läuft.",
+        "lang": "de",
+        "fallbackTranslations": {
+          "id": "Ide bagus! Untuk prototipe sebaiknya kita tanpa backend dan memakai data JSON lokal dengan caching agar demo berjalan stabil.",
+          "en": "Good idea! For the prototype we should skip a backend and use local JSON data with caching so the demo runs stably."
+        }
+      },
+      {
+        "id": "rm6",
+        "senderId": "u5",
+        "text": "UI 디자인은 제가 맡을게요! 번역 버튼과 원문 보기 전환이 한눈에 들어오도록 깔끔하게 구성하겠습니다.",
+        "lang": "ko",
+        "fallbackTranslations": {
+          "id": "Desain UI biar aku yang pegang! Aku akan buat tampilannya rapi supaya tombol terjemah dan lihat asli langsung terlihat jelas.",
+          "en": "I'll take care of the UI design! I'll keep it clean so the translate button and original text toggle are immediately clear."
+        }
+      },
+      {
+        "id": "rm7",
+        "senderId": "u1",
+        "text": "Mantap! Target kita hari Rabu semua fitur inti sudah terhubung dan Kamis kita latihan rekam video demo.",
+        "lang": "id",
+        "fallbackTranslations": {
+          "id": "Mantap! Target kita hari Rabu semua fitur inti sudah terhubung dan Kamis kita latihan rekam video demo.",
+          "en": "Awesome! Our target is to have all core features connected by Wednesday and rehearse recording the demo video on Thursday."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "name": "Cross-Cultural Thesis & Research",
+    "topic": "Berbagi responden kuesioner dan tips metodologi riset antarnegara",
+    "description": "Forum saling bantu penyebaran kuesioner skripsi/tesis dan validasi instrumen riset lintas budaya.",
+    "isGlobal": true,
+    "isPrivate": false,
+    "ownerId": "u6",
+    "memberIds": ["u1", "u3", "u6", "u7"],
+    "memberCount": 95,
+    "inviteCode": "",
+    "messages": [
+      {
+        "id": "rm8",
+        "senderId": "u6",
+        "text": "Bonjour à tous ! Ce salon est idéal pour s'entraider sur nos questionnaires de mémoire et thèses de licence.",
+        "lang": "fr",
+        "fallbackTranslations": {
+          "id": "Halo semuanya! Room ini cocok banget untuk saling bantu mengisi kuesioner tesis dan skripsi kita.",
+          "en": "Hello everyone! This room is ideal for helping each other with our master's and bachelor's thesis surveys."
+        }
+      },
+      {
+        "id": "rm9",
+        "senderId": "u3",
+        "text": "Com certeza! Já consegui 15 respostas de estudantes da Ásia e Europa graças ao pessoal daqui.",
+        "lang": "pt",
+        "fallbackTranslations": {
+          "id": "Pastinya! Aku sudah dapat 15 responden mahasiswa dari Asia dan Eropa berkat teman-teman di sini.",
+          "en": "Definitely! I already got 15 responses from students in Asia and Europe thanks to folks here."
+        }
+      },
+      {
+        "id": "rm10",
+        "senderId": "u1",
+        "text": "Terima kasih semuanya! Minggu depan aku akan bagikan tautan uji coba usability di sini.",
+        "lang": "id",
+        "fallbackTranslations": {
+          "id": "Terima kasih semuanya! Minggu depan aku akan bagikan tautan uji coba usability di sini.",
+          "en": "Thank you everyone! Next week I will share the usability testing link here."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "name": "Tim Desain UI/UX & Riset HCI",
+    "topic": "Review wireframe, aksesibilitas, dan sistem desain lintas perangkat",
+    "description": "Ruang diskusi privat khusus anggota tim desain untuk mengulas komponen antarmuka sebelum pengembangan.",
+    "isGlobal": false,
+    "isPrivate": true,
+    "ownerId": "u1",
+    "memberIds": ["u1", "u3", "u5"],
+    "memberCount": 3,
+    "inviteCode": "UIUX26",
+    "messages": [
+      {
+        "id": "rm11",
+        "senderId": "u1",
+        "text": "Halo Min-ji dan Camila! Aku buat room privat ini khusus buat kita bahas revisi desain kartu feed dan navigasi bawah.",
+        "lang": "id",
+        "fallbackTranslations": {
+          "id": "Halo Min-ji dan Camila! Aku buat room privat ini khusus buat kita bahas revisi desain kartu feed dan navigasi bawah.",
+          "en": "Hi Min-ji and Camila! I created this private room specifically for us to discuss revisions to the feed card and bottom navigation."
+        }
+      },
+      {
+        "id": "rm12",
+        "senderId": "u5",
+        "text": "좋아요! 플로팅 내비게이션 바의 여백과 태그 칩 색상을 방금 업데이트해서 공유할게요.",
+        "lang": "ko",
+        "fallbackTranslations": {
+          "id": "Bagus! Aku baru saja memperbarui jarak pada bilah navigasi melayang dan warna chip tag, sebentar lagi kubagikan.",
+          "en": "Sounds great! I just updated the spacing on the floating navigation bar and tag chip colors, sharing it shortly."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "name": "Open Source & GitHub Contributors",
+    "topic": "Kolaborasi repositori open source mahasiswa dan diskusi pull request",
+    "description": "Komunitas global bagi mahasiswa yang ingin mulai berkontribusi pada proyek perangkat lunak sumber terbuka.",
+    "isGlobal": true,
+    "isPrivate": false,
+    "ownerId": "u4",
+    "memberIds": ["u2", "u4", "u9", "u10"],
+    "memberCount": 312,
+    "inviteCode": "",
+    "messages": [
+      {
+        "id": "rm13",
+        "senderId": "u4",
+        "text": "Willkommen! Schaut euch gerne die Issues mit dem Label 'good first issue' in unserer Liste an.",
+        "lang": "de",
+        "fallbackTranslations": {
+          "id": "Selamat datang! Silakan cek daftar issue berlabel 'good first issue' di daftar kami.",
+          "en": "Welcome! Feel free to check out the issues labeled 'good first issue' in our list."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "name": "NLP & Multilingual AI Study Group",
+    "topic": "Diskusi paper Transformer, LLM, dan dataset bahasa berdaya rendah",
+    "description": "Kelompok belajar mingguan membahas perkembangan terbaru pemrosesan bahasa alami dan model multibahasa.",
+    "isGlobal": true,
+    "isPrivate": false,
+    "ownerId": "u9",
+    "memberIds": ["u2", "u7", "u9"],
+    "memberCount": 245,
+    "inviteCode": "",
+    "messages": [
+      {
+        "id": "rm14",
+        "senderId": "u9",
+        "text": "This week we are dissecting attention scaling laws and cross-lingual transfer in lightweight models.",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Minggu ini kita membedah hukum penskalaan attention dan transfer lintas bahasa pada model ringan.",
+          "en": "This week we are dissecting attention scaling laws and cross-lingual transfer in lightweight models."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "name": "IoT & Smart Campus Hardware",
+    "topic": "Berbagi skematik mikrokontroler, sensor lingkungan, dan protokol MQTT",
+    "description": "Wadah diskusi mahasiswa teknik elektro dan robotika seputar proyek perangkat keras kampus pintar.",
+    "isGlobal": true,
+    "isPrivate": false,
+    "ownerId": "u8",
+    "memberIds": ["u4", "u8"],
+    "memberCount": 178,
+    "inviteCode": "",
+    "messages": [
+      {
+        "id": "rm15",
+        "senderId": "u8",
+        "text": "¿Alguien ha probado integrar sensores de calidad del aire con ESP32 usando sueño profundo para ahorrar batería?",
+        "lang": "es",
+        "fallbackTranslations": {
+          "id": "Ada yang pernah mencoba mengintegrasikan sensor kualitas udara dengan ESP32 memakai mode deep sleep untuk menghemat baterai?",
+          "en": "Has anyone tried integrating air quality sensors with ESP32 using deep sleep mode to save battery?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "r7",
+    "name": "HealthTech & Biomedical Innovation",
+    "topic": "Penerapan AI dalam diagnostik medis dan etika data kesehatan",
+    "description": "Ruang kolaborasi lintas disiplin antara mahasiswa teknik biomedis, ilmu data, dan kedokteran.",
+    "isGlobal": true,
+    "isPrivate": false,
+    "ownerId": "u7",
+    "memberIds": ["u7", "u9"],
+    "memberCount": 140,
+    "inviteCode": "",
+    "messages": [
+      {
+        "id": "rm16",
+        "senderId": "u7",
+        "text": "Looking for data science students interested in medical imaging segmentation benchmarks.",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Mencari mahasiswa sains data yang tertarik pada tolok ukur segmentasi pencitraan medis.",
+          "en": "Looking for data science students interested in medical imaging segmentation benchmarks."
+        }
+      }
+    ]
+  },
+  {
+    "id": "r8",
+    "name": "Student Startup & Pitching Club",
+    "topic": "Validasi ide bisnis, penyusunan pitch deck, dan pencarian co-founder",
+    "description": "Komunitas wirausaha mahasiswa untuk saling memberi masukan model bisnis dan latihan pitching.",
+    "isGlobal": true,
+    "isPrivate": false,
+    "ownerId": "u10",
+    "memberIds": ["u3", "u6", "u10"],
+    "memberCount": 89,
+    "inviteCode": "",
+    "messages": [
+      {
+        "id": "rm17",
+        "senderId": "u10",
+        "text": "Drop your one-liner startup pitch here and let's give constructive feedback on your value proposition!",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Tulis satu kalimat pitch startup kalian di sini dan mari saling memberi masukan konstruktif soal proposisi nilainya!",
+          "en": "Drop your one-liner startup pitch here and let's give constructive feedback on your value proposition!"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+// TEMPEL ke dalam class Repository di lib/data/repository.dart
+// (file ini tidak dikompilasi; hanya potongan kode).
+//
+// Pastikan import berikut ada di bagian atas repository.dart:
+//   import '../models/comment.dart';
+
+/// Menambah komentar (atau balasan bila [parentId] diisi) pada materi arsip.
+void addNoteComment(
+  String noteId,
+  String text,
+  String lang, {
+  String? parentId,
+}) {
+  final note = noteById(noteId);
+  final trimmed = text.trim();
+  if (note == null || trimmed.isEmpty) return;
+  note.addComment(
+    Comment(
+      id: 'c_${DateTime.now().microsecondsSinceEpoch}',
+      authorId: currentUser.id,
+      text: trimmed,
+      lang: lang,
+      createdAt: DateTime.now(),
+    ),
+    parentId: parentId,
+  );
+  notifyListeners();
+}
+
+/// [vote] = 1 (upvote) atau -1 (downvote); menekan yang sama lagi = batal.
+void voteNoteComment(String noteId, String commentId, int vote) {
+  final note = noteById(noteId);
+  if (note == null) return;
+  note.voteComment(commentId, vote);
+  notifyListeners();
+}

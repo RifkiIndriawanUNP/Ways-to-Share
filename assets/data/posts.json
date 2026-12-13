@@ -1,0 +1,301 @@
+[
+  {
+    "id": "p1",
+    "authorId": "u2",
+    "title": "グローバルAIハッカソン：UI/UX＆バックエンド仲間募集！",
+    "titleTranslations": {
+      "id": "Global AI Hackathon: Dicari Rekan Tim UI/UX & Backend!",
+      "en": "Global AI Hackathon: Looking for UI/UX & Backend Teammates!"
+    },
+    "caption": "来月のグローバルAIハッカソンに向けて、UI/UXデザイナーとバックエンド担当のチームメイトを募集しています！オンラインで一緒に開発しませんか？",
+    "lang": "ja",
+    "fallbackTranslations": {
+      "id": "Kami sedang mencari rekan tim UI/UX designer dan backend developer untuk Hackathon AI Global bulan depan! Yuk kolaborasi mengembangkan aplikasi secara online!",
+      "en": "Looking for UI/UX designer and backend developer teammates for next month's Global AI Hackathon! Anyone interested in building together online?"
+    },
+    "imageAssets": [
+      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "category": "Cari Tim",
+    "majorTag": "Computer Science",
+    "countryTag": "Jepang",
+    "timeLabel": "2 jam lalu",
+    "score": 42,
+    "comments": [
+      {
+        "id": "c1",
+        "authorId": "u3",
+        "text": "Tenho experiência com UI/UX no Figma e adoraria participar! Posso te mandar meu portfólio?",
+        "lang": "pt",
+        "fallbackTranslations": {
+          "id": "Saya punya pengalaman UI/UX di Figma dan senang sekali kalau bisa ikut! Boleh saya kirim portofolio saya?",
+          "en": "I have UI/UX experience in Figma and would love to join! Can I send you my portfolio?"
+        }
+      },
+      {
+        "id": "c2",
+        "authorId": "u9",
+        "text": "I can help with Python backend and Gemini API integration. Let's connect!",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Saya bisa bantu di bagian backend Python dan integrasi Gemini API. Mari terhubung!",
+          "en": "I can help with Python backend and Gemini API integration. Let's connect!"
+        }
+      },
+      {
+        "id": "c3",
+        "authorId": "u1",
+        "text": "Keren banget! Kalau masih butuh anggota bagian frontend Flutter, kabari ya.",
+        "lang": "id",
+        "fallbackTranslations": {
+          "id": "Keren banget! Kalau masih butuh anggota bagian frontend Flutter, kabari ya.",
+          "en": "So cool! Let me know if you still need someone for the Flutter frontend."
+        }
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "authorId": "u3",
+    "title": "Pesquisa TCC: Hábitos de Estudo Colaborativo Internacional",
+    "titleTranslations": {
+      "id": "Survei Skripsi: Kebiasaan Belajar Kolaboratif Internasional",
+      "en": "Thesis Survey: International Collaborative Study Habits"
+    },
+    "caption": "Pessoal, estou fazendo uma pesquisa rápida para meu TCC sobre hábitos de estudo colaborativo entre universitários de diferentes países. Leva só 3 minutos para responder!",
+    "lang": "pt",
+    "fallbackTranslations": {
+      "id": "Teman-teman, saya sedang melakukan survei singkat untuk skripsi saya tentang kebiasaan belajar kolaboratif di kalangan mahasiswa dari berbagai negara. Hanya butuh 3 menit untuk mengisi!",
+      "en": "Hey everyone, I am conducting a quick survey for my undergraduate thesis on collaborative study habits among university students across countries. It only takes 3 minutes to fill out!"
+    },
+    "imageAssets": [
+      "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "category": "Kuesioner",
+    "majorTag": "Sistemas de Informação",
+    "countryTag": "Brasil",
+    "timeLabel": "5 jam lalu",
+    "score": 28,
+    "comments": [
+      {
+        "id": "c4",
+        "authorId": "u4",
+        "text": "Habe gerade ausgefüllt! Viel Erfolg bei deiner Abschlussarbeit.",
+        "lang": "de",
+        "fallbackTranslations": {
+          "id": "Baru saja saya isi! Semoga sukses dengan skripsimu.",
+          "en": "Just filled it out! Good luck with your thesis."
+        }
+      },
+      {
+        "id": "c5",
+        "authorId": "u6",
+        "text": "Répondu ! Les questions sur l'apprentissage interculturel sont très pertinentes.",
+        "lang": "fr",
+        "fallbackTranslations": {
+          "id": "Sudah diisi! Pertanyaan seputar pembelajaran lintas budayanya sangat relevan.",
+          "en": "Answered! The questions on intercultural learning are very relevant."
+        }
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "authorId": "u4",
+    "title": "Zusammenfassung: Konsens-Algorithmen (Raft & Paxos)",
+    "titleTranslations": {
+      "id": "Ringkasan Materi: Algoritma Konsensus (Raft & Paxos)",
+      "en": "Study Summary: Consensus Algorithms (Raft & Paxos)"
+    },
+    "caption": "Ich habe meine Zusammenfassung für Verteilte Systeme (Konsens-Algorithmen wie Raft und Paxos) hochgeladen. Ideal zur Prüfungsvorbereitung!",
+    "lang": "de",
+    "fallbackTranslations": {
+      "id": "Saya baru saja mengunggah ringkasan materi Sistem Terdistribusi (algoritma konsensus seperti Raft dan Paxos). Sangat cocok untuk persiapan ujian!",
+      "en": "I just uploaded my summary for Distributed Systems (consensus algorithms like Raft and Paxos). Great for exam preparation!"
+    },
+    "imageAssets": [
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "category": "Catatan",
+    "majorTag": "Informatik",
+    "countryTag": "Jerman",
+    "timeLabel": "1 hari lalu",
+    "score": 35,
+    "comments": [
+      {
+        "id": "c6",
+        "authorId": "u10",
+        "text": "The diagram explaining leader election in Raft saved my midterm prep. Thanks Lukas!",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Diagram yang menjelaskan pemilihan leader di Raft menyelamatkan persiapan UTS saya. Terima kasih Lukas!",
+          "en": "The diagram explaining leader election in Raft saved my midterm prep. Thanks Lukas!"
+        }
+      },
+      {
+        "id": "c7",
+        "authorId": "u2",
+        "text": "とても分かりやすいまとめですね！日本語に翻訳して復習に使わせてもらいます。",
+        "lang": "ja",
+        "fallbackTranslations": {
+          "id": "Ringkasan yang sangat mudah dipahami! Saya akan terjemahkan ke bahasa Jepang untuk bahan mengulang materi.",
+          "en": "Very clear summary! I'll translate it into Japanese to use for my review."
+        }
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "authorId": "u5",
+    "title": "국제 학생 디자인 챌린지 팀원 구합니다!",
+    "titleTranslations": {
+      "id": "Mencari Rekan Tim Tantangan Desain Mahasiswa Internasional!",
+      "en": "Looking for International Student Design Challenge Teammate!"
+    },
+    "caption": "이번 국제 학생 디자인 챌린지 주제는 '언어 장벽 없는 캠퍼스 생활'입니다. 다른 전공 학생 한 명과 팀을 이루어 지원하고 싶어요!",
+    "lang": "ko",
+    "fallbackTranslations": {
+      "id": "Tema Tantangan Desain Mahasiswa Internasional kali ini adalah 'Kehidupan Kampus Tanpa Hambatan Bahasa'. Saya ingin membentuk tim dengan satu mahasiswa dari jurusan lain untuk mendaftar!",
+      "en": "The theme for this International Student Design Challenge is 'Campus Life Without Language Barriers'. I am looking to team up with a student from another major to apply!"
+    },
+    "imageAssets": [
+      "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "category": "Lomba",
+    "majorTag": "Industrial Design",
+    "countryTag": "Korea Selatan",
+    "timeLabel": "1 hari lalu",
+    "score": 31,
+    "comments": [
+      {
+        "id": "c8",
+        "authorId": "u1",
+        "text": "Temanya relevan banget sama aplikasi kita! Semoga cepat dapat partner tim yang cocok.",
+        "lang": "id",
+        "fallbackTranslations": {
+          "id": "Temanya relevan banget sama aplikasi kita! Semoga cepat dapat partner tim yang cocok.",
+          "en": "The theme is super relevant to our app! Hope you find a matching teammate soon."
+        }
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "authorId": "u8",
+    "title": "Buscamos equipo: Concurso Internacional Ciudades Sostenibles",
+    "titleTranslations": {
+      "id": "Dicari Tim: Kompetisi Internasional Kota Berkelanjutan",
+      "en": "Team Wanted: International Sustainable Cities Competition"
+    },
+    "caption": "Buscamos estudiantes de ingeniería o ciencias ambientales para el concurso internacional de ciudades sostenibles. Tenemos el prototipo de sensores listo.",
+    "lang": "es",
+    "fallbackTranslations": {
+      "id": "Kami mencari mahasiswa teknik atau ilmu lingkungan untuk lomba internasional kota berkelanjutan. Prototipe sensor kami sudah siap.",
+      "en": "We are looking for engineering or environmental science students for the international sustainable cities competition. Our sensor prototype is ready."
+    },
+    "imageAssets": [],
+    "category": "Cari Tim",
+    "majorTag": "Ingeniería en Robótica",
+    "countryTag": "Meksiko",
+    "timeLabel": "2 hari lalu",
+    "score": 24,
+    "comments": [
+      {
+        "id": "c9",
+        "authorId": "u7",
+        "text": "Can biomedical or environmental data sensors be integrated into your hardware board?",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Apakah sensor data biomedis atau lingkungan bisa diintegrasikan ke papan perangkat keras kalian?",
+          "en": "Can biomedical or environmental data sensors be integrated into your hardware board?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "authorId": "u6",
+    "title": "Fiches de révision : Économie des plateformes numériques",
+    "titleTranslations": {
+      "id": "Catatan Belajar: Ekonomi Platform Digital & Efek Jaringan",
+      "en": "Study Notes: Digital Platform Economics & Network Effects"
+    },
+    "caption": "Partage de mes fiches de révision sur l'économie des plateformes numériques et les effets de réseau. N'hésitez pas à poser vos questions en commentaire !",
+    "lang": "fr",
+    "fallbackTranslations": {
+      "id": "Berbagi catatan belajar saya tentang ekonomi platform digital dan efek jaringan. Jangan ragu untuk bertanya di kolom komentar!",
+      "en": "Sharing my study notes on digital platform economics and network effects. Feel free to ask your questions in the comments!"
+    },
+    "imageAssets": [
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "category": "Catatan",
+    "majorTag": "Sciences Économiques",
+    "countryTag": "Prancis",
+    "timeLabel": "2 hari lalu",
+    "score": 19,
+    "comments": []
+  },
+  {
+    "id": "p7",
+    "authorId": "u1",
+    "title": "Kuesioner Evaluasi UI/UX Aplikasi Pertukaran Pelajar Virtual",
+    "titleTranslations": {
+      "id": "Kuesioner Evaluasi UI/UX Aplikasi Pertukaran Pelajar Virtual",
+      "en": "UI/UX Evaluation Survey for Virtual Student Exchange App"
+    },
+    "caption": "Halo semua! Kami sedang mengumpulkan responden mahasiswa internasional untuk kuesioner evaluasi antarmuka aplikasi pertukaran pelajar virtual. Bantu isi ya!",
+    "lang": "id",
+    "fallbackTranslations": {
+      "id": "Halo semua! Kami sedang mengumpulkan responden mahasiswa internasional untuk kuesioner evaluasi antarmuka aplikasi pertukaran pelajar virtual. Bantu isi ya!",
+      "en": "Hello everyone! We are gathering international student respondents for a UI evaluation survey on a virtual student exchange app. Please help fill it out!"
+    },
+    "imageAssets": [],
+    "category": "Kuesioner",
+    "majorTag": "Teknik Informatika",
+    "countryTag": "Indonesia",
+    "timeLabel": "3 hari lalu",
+    "score": 27,
+    "comments": [
+      {
+        "id": "c10",
+        "authorId": "u5",
+        "text": "Done! The mobile layout questions were very clear and easy to answer.",
+        "lang": "en",
+        "fallbackTranslations": {
+          "id": "Sudah diisi! Pertanyaan seputar tata letak selulernya sangat jelas dan mudah dijawab.",
+          "en": "Done! The mobile layout questions were very clear and easy to answer."
+        }
+      }
+    ]
+  },
+  {
+    "id": "p8",
+    "authorId": "u9",
+    "title": "Asia-Pacific Student Data Science Bowl 2026 – Last Call!",
+    "titleTranslations": {
+      "id": "Asia-Pacific Student Data Science Bowl 2026 – Panggilan Terakhir!",
+      "en": "Asia-Pacific Student Data Science Bowl 2026 – Last Call!"
+    },
+    "caption": "Registrations for the Asia-Pacific Student Data Science Bowl close this Friday! Looking for one teammate comfortable with data visualization and storytelling.",
+    "lang": "en",
+    "fallbackTranslations": {
+      "id": "Pendaftaran Asia-Pacific Student Data Science Bowl ditutup Jumat ini! Mencari satu rekan tim yang mahir dalam visualisasi data dan penyampaian cerita.",
+      "en": "Registrations for the Asia-Pacific Student Data Science Bowl close this Friday! Looking for one teammate comfortable with data visualization and storytelling."
+    },
+    "imageAssets": [
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "category": "Lomba",
+    "majorTag": "Data Science",
+    "countryTag": "India",
+    "timeLabel": "4 hari lalu",
+    "score": 38,
+    "comments": []
+  }
+]

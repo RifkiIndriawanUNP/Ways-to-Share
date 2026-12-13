@@ -1,0 +1,119 @@
+{
+  "u2": [
+    {
+      "id": "m1",
+      "senderId": "u2",
+      "text": "こんにちは、サリさん！ハッカソンの投稿にコメントしてくれてありがとうございます。",
+      "lang": "ja",
+      "timeLabel": "10:12",
+      "fallbackTranslations": {
+        "id": "Halo, Sari! Terima kasih sudah berkomentar di postingan hackathon saya.",
+        "en": "Hello, Sari! Thank you for commenting on my hackathon post."
+      }
+    },
+    {
+      "id": "m2",
+      "senderId": "u1",
+      "text": "Halo Kenji! Sama-sama. Kebetulan aku juga sedang mendalami Flutter dan integrasi Gemini API.",
+      "lang": "id",
+      "timeLabel": "10:15",
+      "fallbackTranslations": {
+        "id": "Halo Kenji! Sama-sama. Kebetulan aku juga sedang mendalami Flutter dan integrasi Gemini API.",
+        "en": "Hi Kenji! You're welcome. Coincidentally, I'm also exploring Flutter and Gemini API integration."
+      }
+    },
+    {
+      "id": "m3",
+      "senderId": "u2",
+      "text": "それは素晴らしいですね！Flutterでクロスプラットフォームのアプリを作れれば、デモの完成度が一気に上がります。",
+      "lang": "ja",
+      "timeLabel": "10:18",
+      "read": false,
+      "fallbackTranslations": {
+        "id": "Itu luar biasa! Kalau kita bisa membuat aplikasi lintas platform dengan Flutter, kualitas demonya akan langsung meningkat.",
+        "en": "That's awesome! If we can build a cross-platform app with Flutter, our demo quality will level up instantly."
+      }
+    },
+    {
+      "id": "m4",
+      "senderId": "u1",
+      "text": "Setuju! Kira-kira kapan kita bisa diskusi konsep awal dan pembagian tugas tim?",
+      "lang": "id",
+      "timeLabel": "10:20",
+      "fallbackTranslations": {
+        "id": "Setuju! Kira-kira kapan kita bisa diskusi konsep awal dan pembagian tugas tim?",
+        "en": "Agreed! Around when can we discuss the initial concept and team task division?"
+      }
+    },
+    {
+      "id": "m5",
+      "senderId": "u2",
+      "text": "今週の土曜日の夜、日本時間の21時（インドネシア時間19時）はどうですか？",
+      "lang": "ja",
+      "timeLabel": "10:24",
+      "read": false,
+      "fallbackTranslations": {
+        "id": "Bagaimana kalau Sabtu malam minggu ini, pukul 21.00 waktu Jepang (19.00 WIB)?",
+        "en": "How about this Saturday night at 9 PM Japan time (7 PM Indonesia time)?"
+      }
+    },
+    {
+      "id": "m6",
+      "senderId": "u1",
+      "text": "Jam 19.00 WIB pas banget! Nanti aku siapkan draf wireframe awalnya ya.",
+      "lang": "id",
+      "timeLabel": "10:25",
+      "fallbackTranslations": {
+        "id": "Jam 19.00 WIB pas banget! Nanti aku siapkan draf wireframe awalnya ya.",
+        "en": "7 PM WIB works perfectly! I'll prepare the initial wireframe draft before then."
+      }
+    }
+  ],
+  "u3": [
+    {
+      "id": "m7",
+      "senderId": "u3",
+      "text": "Oi Sari! Vi seu perfil e adorei saber que você também curte UI/UX Design.",
+      "lang": "pt",
+      "timeLabel": "Kemarin",
+      "fallbackTranslations": {
+        "id": "Hai Sari! Aku lihat profilmu dan senang tahu kamu juga suka UI/UX Design.",
+        "en": "Hi Sari! I saw your profile and loved knowing you also enjoy UI/UX Design."
+      }
+    },
+    {
+      "id": "m8",
+      "senderId": "u1",
+      "text": "Hai Camila! Aku baru saja mengisi kuesioner skripsimu tentang kebiasaan belajar kolaboratif.",
+      "lang": "id",
+      "timeLabel": "Kemarin",
+      "fallbackTranslations": {
+        "id": "Hai Camila! Aku baru saja mengisi kuesioner skripsimu tentang kebiasaan belajar kolaboratif.",
+        "en": "Hi Camila! I just filled out your thesis survey on collaborative study habits."
+      }
+    },
+    {
+      "id": "m9",
+      "senderId": "u3",
+      "text": "Muito obrigada pela ajuda! Sua resposta da Indonésia deixa minha amostra muito mais diversa.",
+      "lang": "pt",
+      "timeLabel": "09:12",
+      "read": false,
+      "fallbackTranslations": {
+        "id": "Terima kasih banyak atas bantuannya! Jawabanmu dari Indonesia membuat sampel dataku jauh lebih beragam.",
+        "en": "Thank you so much for the help! Your response from Indonesia makes my data sample much more diverse."
+      }
+    },
+    {
+      "id": "m10",
+      "senderId": "u1",
+      "text": "Senang bisa membantu! Nanti kalau kuesioner evaluasiku sudah siap, aku izin kirim ke kamu juga ya.",
+      "lang": "id",
+      "timeLabel": "09:15",
+      "fallbackTranslations": {
+        "id": "Senang bisa membantu! Nanti kalau kuesioner evaluasiku sudah siap, aku izin kirim ke kamu juga ya.",
+        "en": "Happy to help! Once my evaluation survey is ready, I'll send it over to you too."
+      }
+    }
+  ]
+}

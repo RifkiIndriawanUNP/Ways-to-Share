@@ -1,0 +1,112 @@
+[
+  {
+    "id": "u1",
+    "name": "Sari Wulandari",
+    "campus": "Universitas Indonesia",
+    "major": "Teknik Informatika",
+    "country": "Indonesia",
+    "langs": ["id", "en"],
+    "interests": ["AI & Machine Learning", "UI/UX Design", "Pertukaran Budaya", "Hackathon"],
+    "bio": "Mahasiswi Informatika semester 5 di Depok yang tertarik dengan proyek lintas negara dan riset teknologi edukasi.",
+    "avatarAsset": "assets/images/avatars/u1.jpg"
+  },
+  {
+    "id": "u2",
+    "name": "Kenji Takahashi",
+    "campus": "University of Tokyo",
+    "major": "Computer Science",
+    "country": "Jepang",
+    "langs": ["ja", "en"],
+    "interests": ["Robotics", "AI & Machine Learning", "Open Source", "Fotografi"],
+    "bio": "Undergraduate CS student in Tokyo researching computer vision and looking for global teammates for international hackathons.",
+    "avatarAsset": "assets/images/avatars/u2.jpg"
+  },
+  {
+    "id": "u3",
+    "name": "Camila Silva",
+    "campus": "Universidade de São Paulo",
+    "major": "Sistemas de Informação",
+    "country": "Brasil",
+    "langs": ["pt", "en"],
+    "interests": ["Data Science", "UI/UX Design", "Startup", "Musik"],
+    "bio": "Estudante de Sistemas de Informação em São Paulo apaixonada por produtos digitais inclusivos e colaboração acadêmica.",
+    "avatarAsset": "assets/images/avatars/u3.jpg"
+  },
+  {
+    "id": "u4",
+    "name": "Lukas Weber",
+    "campus": "TU Munich",
+    "major": "Informatik",
+    "country": "Jerman",
+    "langs": ["de", "en"],
+    "interests": ["Distributed Systems", "Open Source", "Sustainability Tech", "Hiking"],
+    "bio": "Informatik-Student an der TUM mit Fokus auf Cloud-Architektur und nachhaltige Softwareentwicklung.",
+    "avatarAsset": "assets/images/avatars/u4.jpg"
+  },
+  {
+    "id": "u5",
+    "name": "Min-ji Seo",
+    "campus": "KAIST",
+    "major": "Industrial Design",
+    "country": "Korea Selatan",
+    "langs": ["ko", "en"],
+    "interests": ["UI/UX Design", "Human-Computer Interaction", "Pertukaran Budaya", "Ilustrasi"],
+    "bio": "HCI and Product Design student at KAIST exploring cross-cultural mobile interfaces and accessible design systems.",
+    "avatarAsset": "assets/images/avatars/u5.jpg"
+  },
+  {
+    "id": "u6",
+    "name": "Lucas Moreau",
+    "campus": "Sorbonne Université",
+    "major": "Sciences Économiques",
+    "country": "Prancis",
+    "langs": ["fr", "en"],
+    "interests": ["Digital Economy", "Startup", "Riset Sosial", "Debat"],
+    "bio": "Étudiant en économie numérique à Paris, intéressé par l'impact des plateformes collaboratives sur les étudiants.",
+    "avatarAsset": "assets/images/avatars/u6.jpg"
+  },
+  {
+    "id": "u7",
+    "name": "Aisha Al-Mansoor",
+    "campus": "Khalifa University",
+    "major": "Biomedical Engineering",
+    "country": "UEA",
+    "langs": ["ar", "en"],
+    "interests": ["HealthTech", "AI & Machine Learning", "Riset Akademik", "Volunteering"],
+    "bio": "Biomedical engineering senior in Abu Dhabi working on AI-assisted diagnostic tools and global student networks.",
+    "avatarAsset": "assets/images/avatars/u7.jpg"
+  },
+  {
+    "id": "u8",
+    "name": "Mateo Rojas",
+    "campus": "Tecnológico de Monterrey",
+    "major": "Ingeniería en Robótica",
+    "country": "Meksiko",
+    "langs": ["es", "en"],
+    "interests": ["Robotics", "IoT", "Hackathon", "Kopi"],
+    "bio": "Estudiante de robótica en Monterrey construyendo prototipos IoT para ciudades inteligentes y competencias internacionales.",
+    "avatarAsset": "assets/images/avatars/u8.jpg"
+  },
+  {
+    "id": "u9",
+    "name": "Ananya Sharma",
+    "campus": "IIT Bombay",
+    "major": "Data Science",
+    "country": "India",
+    "langs": ["hi", "en"],
+    "interests": ["Data Science", "Natural Language Processing", "Open Source", "Catur"],
+    "bio": "Data Science student at IIT Bombay focusing on multilingual NLP models and low-resource language datasets.",
+    "avatarAsset": "assets/images/avatars/u9.jpg"
+  },
+  {
+    "id": "u10",
+    "name": "Daniel Okafor",
+    "campus": "University of Lagos",
+    "major": "Software Engineering",
+    "country": "Nigeria",
+    "langs": ["en"],
+    "interests": ["Mobile Development", "FinTech", "Startup", "Pertukaran Budaya"],
+    "bio": "Software engineering student building offline-first mobile apps and connecting with student builders worldwide.",
+    "avatarAsset": "assets/images/avatars/u10.jpg"
+  }
+]

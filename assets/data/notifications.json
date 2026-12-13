@@ -1,0 +1,62 @@
+[
+  {
+    "id": "x1",
+    "type": "comment",
+    "actorId": "u5",
+    "targetId": "p7",
+    "text": "mengomentari kuesioner UI/UX kamu",
+    "lang": "id",
+    "timeLabel": "15 menit lalu",
+    "read": false
+  },
+  {
+    "id": "x2",
+    "type": "upvote",
+    "actorId": "u2",
+    "targetId": "p7",
+    "text": "menyukai postingan kuesioner kamu",
+    "lang": "id",
+    "timeLabel": "1 jam lalu",
+    "read": false
+  },
+  {
+    "id": "x3",
+    "type": "buddy",
+    "actorId": "u5",
+    "targetId": "u5",
+    "text": "terhubung sebagai teman belajar baru",
+    "lang": "id",
+    "timeLabel": "3 jam lalu",
+    "read": false
+  },
+  {
+    "id": "x4",
+    "type": "room",
+    "actorId": "u2",
+    "targetId": "r1",
+    "text": "mengirim pesan baru di Global AI Hackathon Prep",
+    "lang": "id",
+    "timeLabel": "5 jam lalu",
+    "read": true
+  },
+  {
+    "id": "x5",
+    "type": "comment",
+    "actorId": "u3",
+    "targetId": "p1",
+    "text": "membalas diskusi di postingan Global AI Hackathon",
+    "lang": "id",
+    "timeLabel": "1 hari lalu",
+    "read": true
+  },
+  {
+    "id": "x6",
+    "type": "buddy",
+    "actorId": "u10",
+    "targetId": "u10",
+    "text": "mengirim permintaan sapaan kolaborasi proyek",
+    "lang": "id",
+    "timeLabel": "2 hari lalu",
+    "read": true
+  }
+]
